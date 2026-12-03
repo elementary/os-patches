@@ -1,3 +1,12 @@
+gpgme1.0 (2.0.1-2ubuntu0.1) resolute-security; urgency=medium
+
+  * SECURITY UPDATE: Double free in the status line read code (LP: #2176136)
+    - debian/patches/CVE-2026-129975.patch: Immediately assign the realloced
+      buffer to the context and not just at the end
+    - CVE-2026-129975
+
+ -- Finn Rayk Gartner <finn.gartner@canonical.com>  Thu, 26 Nov 2026 22:47:37 +0100
+
 gpgme1.0 (2.0.1-2build1) resolute; urgency=medium
 
   * No-change rebuild to drop Python 3.13 bits.
